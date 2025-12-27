@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋Hi, LunaRain_079 here!
+<img width="4640" height="2039" alt="129850683_p2" src="https://github.com/user-attachments/assets/8f37c166-cc30-4534-a734-1ef2f2d496f0" />
 
-<!--
-**Saramanda9988/Saramanda9988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  - Java / Go developer, frontend newbie, a “mid-end engineer”
+  </br>
+  - Passionate about CS, interested in observability, DevOps and distributed systems lately!
+  </br>
+  - Galgame & Rhythm game enjoyer, Rock & Vocaloid listener
+</div>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <h3>Just building stuff 4 fun!</h3>
+</div>
