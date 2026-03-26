@@ -16,5 +16,5 @@ _Galgame & Rhythm game enjoyer, Rock & Vocaloid listener_
 </div>
 
 <div align="right">
-  <img src="asserts/signature-animated.svgsignature-animated.svg" alt="signature" />
+  <img src="asserts/signature-animated.svg" alt="signature" />
 </div>
