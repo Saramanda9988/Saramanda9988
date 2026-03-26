@@ -2,13 +2,15 @@
 <img width="4640" height="2039" alt="129850683_p2" src="https://github.com/user-attachments/assets/8f37c166-cc30-4534-a734-1ef2f2d496f0" />
 
 <div align="center">
-  - Java / Go developer, frontend newbie, a “mid-end engineer”
-  </br>
-  - Passionate about CS, interested in observability, DevOps and distributed systems lately!
-  </br>
-  - Galgame & Rhythm game enjoyer, Rock & Vocaloid listener
+    
+_Enjoy the joy of creation and crave continuous learning_
+
+_Passionate about CS, interested in observability and Agent system lately_
+
+_Galgame & Rhythm game enjoyer, Rock & Vocaloid listener_
+
 </div>
 
 <div align="center">
-  <h3>Just building stuff 4 fun!</h3>
+  <h3>Just building something 4 fun!</h3>
 </div>
