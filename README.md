@@ -5,8 +5,6 @@
     
 _Enjoy the joy of creation and crave continuous learning_
 
-_Passionate about CS, interested in observability and Agent system lately_
-
 _Galgame & Rhythm game enjoyer, Rock & Vocaloid listener_
 
 </div>
