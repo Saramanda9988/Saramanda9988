@@ -8,7 +8,7 @@ Just building something 4 fun!" />
 </p>
 
 <p align="right">
-  <img src="asserts/signature-animated.svg" width="182" alt="LunaRain" />
+  <img src="asserts/signature-animated.svg" width="420" alt="LunaRain" />
 </p>
 
 <details align="center">
