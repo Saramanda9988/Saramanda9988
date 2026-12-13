@@ -1,12 +1,6 @@
 <p align="center">
-  <img src="asserts/greeting.svg" width="384" alt="👋Hi,  LunaRain_079 here!" />
-</p>
-
-<p align="center">
-  <img src="asserts/miku.png" width="100%" alt="Hatsune Miku silhouetted against the blue rim of the Earth under a starry sky" />
-</p>
-
-<p align="center">
+  <img src="asserts/greeting.svg" width="384" alt="👋Hi,  LunaRain_079 here!" /><br />
+  <img src="asserts/miku.png" width="100%" alt="Hatsune Miku silhouetted against the blue rim of the Earth under a starry sky" /><br />
   <img src="asserts/intro.svg" width="480"
        alt="Enjoy the joy of creation and crave continuous learning
 Galgame &amp; Rhythm game enjoyer, Rock &amp; Vocaloid listener
