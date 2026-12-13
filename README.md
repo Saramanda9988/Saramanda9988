@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="asserts/greeting.svg" width="510" alt="👋Hi,  LunaRain_079 here!" />
+  <img src="asserts/greeting.svg" width="384" alt="👋Hi,  LunaRain_079 here!" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="asserts/intro.svg" width="600"
+  <img src="asserts/intro.svg" width="480"
        alt="Enjoy the joy of creation and crave continuous learning
 Galgame &amp; Rhythm game enjoyer, Rock &amp; Vocaloid listener
 Just building something 4 fun!" />
@@ -21,7 +21,7 @@ Just building something 4 fun!" />
   <summary><em>The Brain Is Wider Than the Sky</em></summary>
 
 <p align="center">
-  <img src="asserts/verse.svg" width="464"
+  <img src="asserts/verse.svg" width="384"
        alt="The Brain — is wider than the Sky —
 我们的头脑比天空更辽阔
 For — put them side by side —
